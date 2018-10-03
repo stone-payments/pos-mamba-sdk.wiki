@@ -1,5 +1,3 @@
-# MambaSDK
-
 ## O que é?
 
 Este repositório é responsável por todos os pacotes publicados no *npm* com o namespace `@mamba`. Cada pacote foi desenvolvido para que fosse o mais fácil e automático possível atualizar as dependências de um aplicativo Mamba. 
