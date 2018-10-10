@@ -16,15 +16,15 @@ Com ela você pode interagir com funcionalidades a nível de hardware, como Impr
 
 ## Simulador
 
-O **simulador** é uma ferramenta da MAMBA SDK que simula 
+O **Simulador** é uma ferramenta da MAMBA SDK que simula 
 
 ## Sinal
 
-Um **sinal** é como um evento, emitido quando determinado evento ocorre no back-end.
+Um **Sinal** é como um evento, emitido quando determinado evento ocorre no back-end.
 
 ## Slot
 
-Um **slot** é como um callback, uma função executada toda vez que um **sinal** é detectado pelo front-end. 
+Um **Slot** é como um callback, uma função executada toda vez que um **sinal** é detectado pelo front-end. 
 
 ## Wrapper
 
