@@ -2,7 +2,7 @@ Lista de termos e conceitos importantes utilizados na SDK.
 
 ## API Nativa
 
-A *API Nativa* é o conjunto de ferramentas JavaScript que interagem com o Mamba. Com ela você pode interagir com funcionalidades a nível de hardware, como Impressora e Teclado, e operar com métodos de Pagamento ou de Sistema, por exemplo.
+A **API Nativa** é o conjunto de ferramentas JavaScript que interagem com o Mamba. Com ela você pode interagir com funcionalidades a nível de hardware, como Impressora e Teclado, e operar com métodos de Pagamento ou de Sistema, por exemplo.
 
 ## Driver
 
@@ -14,7 +14,7 @@ A *API Nativa* é o conjunto de ferramentas JavaScript que interagem com o Mamba
 
 ## Simulador
 
-O *simulador* é uma ferramenta da MAMBA SDK que simula 
+O **simulador** é uma ferramenta da MAMBA SDK que simula 
 
 ## Sinal
 
