@@ -8,15 +8,21 @@ Com ela você pode interagir com funcionalidades a nível de hardware, como Impr
 
 ## Driver
 
+O **Driver** é uma abstração JavaScript criada pela equipe da SDK para simplificar o uso das interfaces expostas pelo **Mamba**.
+
 ## Kernel
+
+**Kernel**, no contexto da MAMBA SDK, referencia o sistema de baixo nível que opera no Mamba.
 
 ## Mamba
 
-**Mamba** é o 
+**Mamba** é o sistema responsável por realizar as tarefas de baixo nível do **POS** e criar a WebView onde a SDK opera.
+
+O termo também pode ser utilizado para se referir a POS que rodam o sistema Mamba, como o S920 e a Q90 da Pax.
 
 ## Simulador
 
-O **Simulador** é uma ferramenta da MAMBA SDK que simula 
+O **Simulador** é uma ferramenta da Mamba SDK que simula funcionamentos e API fornecidos pelo **Mamba**.
 
 ## Sinal
 
@@ -24,7 +30,7 @@ Um **Sinal** é como um evento, emitido quando determinado evento ocorre no back
 
 ## Slot
 
-Um **Slot** é como um callback, uma função executada toda vez que um **sinal** é detectado pelo front-end. 
+Um **Slot** é como um callback, uma função executada toda vez que um **Sinal** é detectado pelo front-end. 
 
 ## Wrapper
 
