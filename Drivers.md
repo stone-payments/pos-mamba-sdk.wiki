@@ -1,16 +1,31 @@
 ## O que é?
 
-O Mamba exporta para a `window` interfaces que permitem acesso a funcionalidades do *POS*. Entretanto, para construir uma API que encaixa melhor com conceitos de *javascript*, criou-se o conceito de **drivers**. 
+O Mamba exporta para a `window` interfaces que permitem acesso a funcionalidades do *POS* como impressora, teclado alfanumérico e demais recursos da [API Nativa](http://mambasdk-docs.stone.com.br/). 
 
-Um driver é a junção de uma interface exposta pelo Mamba com [alguns métodos](https://github.com/stone-payments/pos-mamba-sdk/blob/develop/packages/pos/drivers/base.js) de controle de [sinais](https://doc.qt.io/archives/qt-4.8/signalsandslots.html), o sistema de eventos do back-end. Também é possível que um driver tenha novos métodos que abstraiam e facilitem o acesso a a funcionalidades do POS.
+No entanto, para construir uma API que se comunique melhor com *javascript*, criamos o conceito de **drivers** na SDK. 
 
-O ponto de acesso a um driver, ou seja, sua API, encontra-se no pacote `@mamba/pos`, mais especificamente no caminho `@mamba/pos/api/nome-do-driver.js`.
+Um driver é a junção de uma interface exposta pelo Mamba com [métodos](https://github.com/stone-payments/pos-mamba-sdk/blob/develop/packages/pos/drivers/base.js) de controle de [sinais](https://doc.qt.io/archives/qt-4.8/signalsandslots.html), o sistema de eventos do back-end.
 
-## Simulação
+O ponto de acesso de cada driver fica no pacote `@mamba/pos`, mais especificamente no caminho de cada driver. Ex: `@mamba/pos/api/nome-do-driver.js`.
 
-Para criar uma simulação de uma interface de driver exposta pelo Mamba, deve-se criar um arquivo `simulation.js` dentro da pasta do driver em questão em `@mamba/pos/drivers/nome-do-driver/`. Deve-se lembrar que a simulação de um driver deve, de fato, simular o back-end, seguindo a mesma assinatura de métodos e sinais.
+Exemplo de ponto de acesso do driver de impressora:
 
-É esperado que um arquivo de simulação siga um padrão específico de `exports`. Como exemplo, toma-se o driver da impressora do POS, `window.$Printer`:
+**@mamba/pos/api/printer.js**
+
+```js
+import extendDriver from '../drivers/extend.js';
+import wrappers from '../drivers/printer/wrappers.js';
+
+export default extendDriver(window.$Printer, wrappers);
+```
+
+## Simulação de comportamentos do back-end
+
+Para criar uma simulação de uma interface de driver exposta pelo Mamba, você deve criar um arquivo `simulation.js` dentro da pasta do driver em questão em `@mamba/pos/drivers/nome-do-driver/`. 
+
+Deve-se lembrar que a simulação de um driver deve, de fato, simular o back-end, seguindo a mesma assinatura de métodos e sinais.
+
+É **obrigatório** que um arquivo de simulação siga um padrão específico de `exports`. Como exemplo, toma-se o driver da impressora do POS, `window.$Printer`:
 
 **@mamba/pos/drivers/printer/simulation.js**
 
