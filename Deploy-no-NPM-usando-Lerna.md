@@ -27,7 +27,7 @@ $ git checkout master
 $ git merge --no-ff release/x.x.x
 ```
 
-#### ⚠️ After master is updated, run the command:
+## ⚠️ After master is updated, run the command to deploy no NPM:
 `$ lerna publish from-package`
 
 #### Then update develop back:
