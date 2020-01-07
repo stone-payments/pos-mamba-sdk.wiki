@@ -20,6 +20,12 @@
 #### 5 - Now apply lerna version to your release branch
 `## $ lerna version # use Yes this time (y)`
 
+⚠️ You can use explicit ou semver keyword:
+
+`lerna version 1.0.1 # explicit`
+
+`lerna version patch # semver keyword`
+
 #### 6 - The next steps needs made manually with PR and code review approval. The commands explains the manual steps.
 
 ```
