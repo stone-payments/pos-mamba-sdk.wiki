@@ -3,8 +3,7 @@
 
 
 #### 2 - Check the next version:
-`$ lerna version` # use No (n) to NOT apply
-
+`$ echo 'n' | lerna version` # using No (n) to NOT apply
 
 #### 3 - Then use the highest version displayed in the last step to create a release branch, where x.x.x is the semantic versioning number
 `$ git checkout -b release/x.x.x # version from previous step`
