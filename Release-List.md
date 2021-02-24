@@ -9,6 +9,7 @@ Aqui você encontra as principais novidades e mudanças da SDK Mamba
 ### 📦 v3.0.0
 - Atualização de cores, ícones e fontes de acordo com o Rebrand Stone
 - Novas variáveis de cor disponíveis em CSS e JS ([README](https://github.com/stone-payments/pos-mamba-sdk/tree/master/packages/styles))
+- App Template também atualizado com a v3 (https://github.com/stone-payments/pos-mamba-app-template)
 
 ### 📣 Pagamento em Pix
 - Tanto v2 quanto v3 da SDK, já permitem o uso de pagamento Pix
