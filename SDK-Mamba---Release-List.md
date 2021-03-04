@@ -1,6 +1,3 @@
-# SDK Mamba - Release List
-Aqui você encontra as principais novidades e mudanças da SDK Mamba
-
 ## 👨‍💻 **Versão Atual:** [![npm version](https://badge.fury.io/js/%40mamba%2Fapp.svg)](https://www.npmjs.com/package/@mamba/app)
 
 # Features
