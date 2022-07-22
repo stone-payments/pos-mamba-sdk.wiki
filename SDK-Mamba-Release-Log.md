@@ -5,11 +5,11 @@
 - através do componente `@mamba/keyboard` v1.0.1
 
 ### novo Teclado version break
-- core - v1.0.0
-- keyboard - v1.0.1
-- cli, configs, logger, pos, styles, webpack, appbar, barcode, brands, carousel, collection, container, dialog, icon, progress, qrcode, radio, sprite, tabs, toast - v4.0.0
-- utils, app, button, printable, range, switch - v5.0.0
-- flatlist - v6.0.0
+- `@mamba/core` - v1.0.0
+- `@mamba/keyboard` - v1.0.1
+- `@mamba/cli`, `@mamba/configs`, `@mamba/logger`, `@mamba/pos`, `@mamba/styles`, `@mamba/webpack`, `@mamba/appbar`, `@mamba/barcode`, `@mamba/brands`, `@mamba/carousel`, `@mamba/collection`, `@mamba/container`, `@mamba/dialog`, `@mamba/icon`, `@mamba/progress`, `@mamba/qrcode`, `@mamba/radio`, `@mamba/sprite`, `@mamba/tabs`, `@mamba/toast` - v4.0.0
+- `@mamba/utils`, `@mamba/app`, `@mamba/button`, `@mamba/printable`, `@mamba/range`, `@mamba/switch` - v5.0.0
+- `@mamba/flatlist` - v6.0.0
 
 # v3
 
