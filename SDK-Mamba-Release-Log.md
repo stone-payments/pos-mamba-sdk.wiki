@@ -1,9 +1,15 @@
 ## 👨‍💻 **Versão Atual:** [![npm version](https://badge.fury.io/js/%40mamba%2Fapp.svg)](https://www.npmjs.com/package/@mamba/app)
 
 # Features
-### 📣 Pagamento em Pix
-- Tanto v2 quanto v3 da SDK, já permitem o uso de pagamento Pix
-- Chame o `Payment.pay()` e no objeto use `transactionType: 'credit' | 'debit' | 'voucher' | 'pix';`
+### Incluído novo Teclado na SDK
+- através do componente `@mamba/keyboard` v1.0.1
+
+### novo Teclado version break
+- core - v1.0.0
+- keyboard - v1.0.1
+- cli, configs, logger, pos, styles, webpack, appbar, barcode, brands, carousel, collection, container, dialog, icon, progress, qrcode, radio, sprite, tabs, toast - v4.0.0
+- utils, app, button, printable, range, switch - v5.0.0
+- flatlist - v6.0.0
 
 # v3
 
