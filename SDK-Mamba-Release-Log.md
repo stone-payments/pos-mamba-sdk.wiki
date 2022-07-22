@@ -1,15 +1,15 @@
 ## 👨‍💻 **Versão Atual:** [![npm version](https://badge.fury.io/js/%40mamba%2Fapp.svg)](https://www.npmjs.com/package/@mamba/app)
 
 # Features
-### Incluído novo Teclado na SDK
-- através do componente `@mamba/keyboard` v1.0.1
+- ### Incluído novo Teclado na SDK
+  - através do componente `@mamba/keyboard` v1.0.1
 
-### novo Teclado version break
-- `@mamba/core` - v1.0.0
-- `@mamba/keyboard` - v1.0.1
-- `@mamba/cli`, `@mamba/configs`, `@mamba/logger`, `@mamba/pos`, `@mamba/styles`, `@mamba/webpack`, `@mamba/appbar`, `@mamba/barcode`, `@mamba/brands`, `@mamba/carousel`, `@mamba/collection`, `@mamba/container`, `@mamba/dialog`, `@mamba/icon`, `@mamba/progress`, `@mamba/qrcode`, `@mamba/radio`, `@mamba/sprite`, `@mamba/tabs`, `@mamba/toast` - v4.0.0
-- `@mamba/utils`, `@mamba/app`, `@mamba/button`, `@mamba/printable`, `@mamba/range`, `@mamba/switch` - v5.0.0
-- `@mamba/flatlist` - v6.0.0
+- ### novo Teclado version break
+  - `@mamba/core` - v1.0.0
+  - `@mamba/keyboard` - v1.0.1
+  - `@mamba/cli`, `@mamba/configs`, `@mamba/logger`, `@mamba/pos`, `@mamba/styles`, `@mamba/webpack`, `@mamba/appbar`, `@mamba/barcode`, `@mamba/brands`, `@mamba/carousel`, `@mamba/collection`, `@mamba/container`, `@mamba/dialog`, `@mamba/icon`, `@mamba/progress`, `@mamba/qrcode`, `@mamba/radio`, `@mamba/sprite`, `@mamba/tabs`, `@mamba/toast` - v4.0.0
+  - `@mamba/utils`, `@mamba/app`, `@mamba/button`, `@mamba/printable`, `@mamba/range`, `@mamba/switch` - v5.0.0
+  - `@mamba/flatlist` - v6.0.0
 
 # v3
 
