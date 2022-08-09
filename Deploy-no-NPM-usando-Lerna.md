@@ -1,43 +1,41 @@
-#### 1 - Checkout de develop branch
-`$ git checkout develop`
+#### 1 - If you want to check the next version:
+`echo 'n' | lerna version` # using No (n) to NOT apply
 
+#### 2 - Then go to release next branch (create if it not exist)
+`git checkout release/next`
 
-#### 2 - Check the next version:
-`$ echo 'n' | lerna version` # using No (n) to NOT apply
+#### 3 (Optional) - If it doesn't exist, the new branch needs exist remotely
+`git push -u origin release/next`
 
-#### 3 - Then use the highest version displayed in the last step to create a release branch, where x.x.x is the semantic versioning number
-`$ git checkout -b release/x.x.x # version from previous step`
+#### 4 - Pull changes from `master` (may have hotfixes):
+`git pull origin master`
 
+#### 5 - Pull changes from `develop`:
+`git pull origin develop`
 
-#### 4 - The new branch needs exist remotely
-`$ git push -u origin release/x.x.x`
+##### 6 - Install dependencies(again, because can exist new deps from modified source), so run:
+`yarn`
 
-##### If needed, install dependencies(again):
- `$ npm i`
-
-
-#### 5 - Now apply lerna version to your release branch
+#### 7 - Now apply lerna version to your release branch
 `## $ lerna version # use Yes this time (y)`
 
-⚠️ You can use explicit ou semver keyword:
+> You can use explicit ou semver keyword:
 
 `lerna version 1.0.1 # explicit`
 
-`lerna version patch # semver keyword`
+`lerna version patch # semver keyword(only bump patch eg.)`
 
-#### 6 - The next steps needs made manually with PR and code review approval. The commands explains the manual steps.
+#### 8 - The next steps needs made manually. Open a PR and code wait review approval.
 
+#### 9 - After PR aproved, checkout master branch updated, and run the command to deploy no NPM:
 ```
-$ git checkout master
-$ git merge --no-ff release/x.x.x
+git checkout master
+git pull
+lerna publish from-package
 ```
 
-## ⚠️ After master is updated, run the command to deploy no NPM:
-`$ lerna publish from-package`
-
-#### Then update develop back:
-10 . `git checkout develop`
-
-11 . `git merge --no-ff release/x.x.x`
-
-12 . `git branch -d release/x.x.x`
+#### 10 - Then update develop back with another PR or by command:
+```
+git checkout develop
+git pull origin master --no-ff
+```
