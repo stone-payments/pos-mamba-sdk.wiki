@@ -7,7 +7,7 @@
 #### 3 (Optional) - If it doesn't exist, the new branch needs exist remotely
 `git push -u origin release/next`
 
-#### 4 - Pull changes from `master` (may have hotfixes):
+#### 4 (Optional) - Pull changes from `master` (may have hotfixes):
 `git pull origin master`
 
 #### 5 - Pull changes from `develop`:
