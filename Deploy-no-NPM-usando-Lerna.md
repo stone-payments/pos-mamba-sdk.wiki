@@ -11,7 +11,7 @@
 `git pull origin master`
 
 #### 5 - Pull changes from `develop`:
-`git pull origin develop`
+`git pull origin develop --no-ff`
 
 ##### 6 - Install dependencies(again, because can exist new deps from modified source), so run:
 `yarn`
