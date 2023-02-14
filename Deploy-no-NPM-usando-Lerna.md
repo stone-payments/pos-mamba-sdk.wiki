@@ -33,11 +33,12 @@
 ```
 git checkout master
 git pull
+yarn
 lerna publish from-package
 ```
 
 #### 10 - Then update develop back with another PR or by command:
 ```
 git checkout develop
-git pull origin master --no-ff
+git pull origin master --no-ff && git push
 ```
