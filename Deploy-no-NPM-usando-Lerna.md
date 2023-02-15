@@ -33,7 +33,7 @@
 ```
 git checkout master
 git pull
-yarn
+yarn --frozen-lockfile
 lerna publish from-package
 ```
 
