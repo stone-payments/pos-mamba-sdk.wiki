@@ -1,6 +1,6 @@
 ### ⚠️ REMEMBER: Before starting release flow, open a PR from your branch to develop, to isolate the new code/logic you are deploying
 
-#### 1(Optional) - If you want to check the next version:
+#### 1 (Optional) - If you want to check the next version:
 `echo 'n' | lerna version` # using No (n) to NOT apply
 
 #### 2 - Then go to release next branch (create if it not exist)
