@@ -10,7 +10,7 @@
 `git push -u origin release/next`
 
 #### 4 (Optional) - Pull changes from `master` (may have hotfixes):
-`git pull origin master`
+`git pull origin master --no-ff`
 
 #### 5.a - Pull changes from `develop`:
 `git pull origin develop --no-ff`
